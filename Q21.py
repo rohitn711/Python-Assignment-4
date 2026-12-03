@@ -1,0 +1,14 @@
+# Question 21: Write a function to calculate the sum of digits of a number.
+
+
+def sum_of_digits(number):
+    n = abs(number)
+    total = 0
+    while n > 0:
+        total += n % 10
+        n //= 10
+    return total
+
+
+num = int(input("Enter an integer: "))
+print(f"Sum of digits of {num} is {sum_of_digits(num)}")
